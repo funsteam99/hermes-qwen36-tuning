@@ -25,7 +25,7 @@
 
 | 元件 | 內容 |
 |---|---|
-| 硬體 | NVIDIA DGX Spark（GB10，統一記憶體） |
+| 硬體 | NVIDIA DGX Spark（GB10，121 GiB 統一記憶體）→ **[平台部署筆記](docs/dgx-spark-platform.md)**（記憶體洩漏陷阱、nightly vs stable、參數相依關係） |
 | 模型 | `nvidia/Qwen3.6-35B-A3B-NVFP4`（MoE，NVFP4 量化） |
 | 推論 | vLLM（nightly image），OpenAI-compatible API |
 | Agent | Hermes Agent，以 custom provider 連本地 vLLM |
