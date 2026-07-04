@@ -1,0 +1,46 @@
+{"id": "simple_en", "ok": true, "detail": "ok", "latency_s": 1.01, "prompt_tokens": 854, "completion_tokens": 90, "reasoning_len": 0, "rep": 0}
+{"id": "simple_zh", "ok": true, "detail": "ok", "latency_s": 3.73, "prompt_tokens": 850, "completion_tokens": 384, "reasoning_len": 0, "rep": 0}
+{"id": "enum_unit", "ok": true, "detail": "ok", "latency_s": 1.29, "prompt_tokens": 857, "completion_tokens": 120, "reasoning_len": 0, "rep": 0}
+{"id": "read_zh", "ok": true, "detail": "ok", "latency_s": 0.74, "prompt_tokens": 854, "completion_tokens": 59, "reasoning_len": 0, "rep": 0}
+{"id": "cmd_ls", "ok": true, "detail": "ok", "latency_s": 0.91, "prompt_tokens": 852, "completion_tokens": 73, "reasoning_len": 0, "rep": 0}
+{"id": "write_simple", "ok": true, "detail": "ok", "latency_s": 1.11, "prompt_tokens": 855, "completion_tokens": 109, "reasoning_len": 0, "rep": 0}
+{"id": "int_arg", "ok": true, "detail": "ok", "latency_s": 3.04, "prompt_tokens": 859, "completion_tokens": 327, "reasoning_len": 0, "rep": 0}
+{"id": "no_tool_zh", "ok": true, "detail": "ok(no call)", "latency_s": 8.44, "prompt_tokens": 852, "completion_tokens": 819, "reasoning_len": 0, "rep": 0}
+{"id": "no_tool_en", "ok": true, "detail": "ok(no call)", "latency_s": 31.66, "prompt_tokens": 853, "completion_tokens": 3533, "reasoning_len": 0, "rep": 0}
+{"id": "tool_pick_calc", "ok": true, "detail": "ok", "latency_s": 0.99, "prompt_tokens": 860, "completion_tokens": 83, "reasoning_len": 0, "rep": 0}
+{"id": "parallel", "ok": true, "detail": "ok", "latency_s": 5.47, "prompt_tokens": 853, "completion_tokens": 606, "reasoning_len": 0, "rep": 0}
+{"id": "distractor_time", "ok": true, "detail": "ok", "latency_s": 1.17, "prompt_tokens": 851, "completion_tokens": 109, "reasoning_len": 0, "rep": 0}
+{"id": "long_sys", "ok": true, "detail": "ok", "latency_s": 2.52, "prompt_tokens": 1871, "completion_tokens": 242, "reasoning_len": 0, "rep": 0}
+{"id": "json_escape", "ok": true, "detail": "ok", "latency_s": 1.9, "prompt_tokens": 869, "completion_tokens": 195, "reasoning_len": 0, "rep": 0}
+{"id": "multiline", "ok": true, "detail": "ok", "latency_s": 2.4, "prompt_tokens": 868, "completion_tokens": 203, "reasoning_len": 0, "rep": 0}
+{"id": "en_cmd", "ok": true, "detail": "ok", "latency_s": 1.28, "prompt_tokens": 858, "completion_tokens": 115, "reasoning_len": 0, "rep": 0}
+{"id": "spurious_trap", "ok": true, "detail": "ok(no call)", "latency_s": 4.98, "prompt_tokens": 862, "completion_tokens": 405, "reasoning_len": 0, "rep": 0}
+{"id": "missing_param", "ok": true, "detail": "ok(no call)", "latency_s": 5.6, "prompt_tokens": 848, "completion_tokens": 567, "reasoning_len": 0, "rep": 0}
+{"id": "unicode_path", "ok": true, "detail": "ok", "latency_s": 1.59, "prompt_tokens": 860, "completion_tokens": 151, "reasoning_len": 0, "rep": 0}
+{"id": "send_msg", "ok": true, "detail": "ok", "latency_s": 1.54, "prompt_tokens": 857, "completion_tokens": 154, "reasoning_len": 0, "rep": 0}
+{"id": "chain_weather", "ok": true, "detail": "ok | turn2: ok", "latency_s": 6.82, "prompt_tokens": 855, "completion_tokens": 567, "reasoning_len": 0, "rep": 0}
+{"id": "chain_files", "ok": true, "detail": "ok | turn2: ok", "latency_s": 2.13, "prompt_tokens": 865, "completion_tokens": 145, "reasoning_len": 0, "rep": 0}
+{"id": "chain_calc", "ok": true, "detail": "ok | turn2: ok", "latency_s": 5.68, "prompt_tokens": 874, "completion_tokens": 477, "reasoning_len": 0, "rep": 0}
+{"id": "simple_en", "ok": true, "detail": "ok", "latency_s": 0.98, "prompt_tokens": 854, "completion_tokens": 86, "reasoning_len": 0, "rep": 1}
+{"id": "simple_zh", "ok": true, "detail": "ok", "latency_s": 1.39, "prompt_tokens": 850, "completion_tokens": 117, "reasoning_len": 0, "rep": 1}
+{"id": "enum_unit", "ok": true, "detail": "ok", "latency_s": 1.04, "prompt_tokens": 857, "completion_tokens": 101, "reasoning_len": 0, "rep": 1}
+{"id": "read_zh", "ok": true, "detail": "ok", "latency_s": 2.84, "prompt_tokens": 854, "completion_tokens": 311, "reasoning_len": 0, "rep": 1}
+{"id": "cmd_ls", "ok": true, "detail": "ok", "latency_s": 0.78, "prompt_tokens": 852, "completion_tokens": 60, "reasoning_len": 0, "rep": 1}
+{"id": "write_simple", "ok": true, "detail": "ok", "latency_s": 5.02, "prompt_tokens": 855, "completion_tokens": 544, "reasoning_len": 0, "rep": 1}
+{"id": "int_arg", "ok": true, "detail": "ok", "latency_s": 3.55, "prompt_tokens": 859, "completion_tokens": 376, "reasoning_len": 0, "rep": 1}
+{"id": "no_tool_zh", "ok": true, "detail": "ok(no call)", "latency_s": 6.93, "prompt_tokens": 852, "completion_tokens": 693, "reasoning_len": 0, "rep": 1}
+{"id": "no_tool_en", "ok": true, "detail": "ok(no call)", "latency_s": 9.52, "prompt_tokens": 853, "completion_tokens": 952, "reasoning_len": 0, "rep": 1}
+{"id": "tool_pick_calc", "ok": true, "detail": "ok", "latency_s": 8.56, "prompt_tokens": 860, "completion_tokens": 942, "reasoning_len": 0, "rep": 1}
+{"id": "parallel", "ok": true, "detail": "ok", "latency_s": 2.25, "prompt_tokens": 853, "completion_tokens": 198, "reasoning_len": 0, "rep": 1}
+{"id": "distractor_time", "ok": true, "detail": "ok", "latency_s": 1.79, "prompt_tokens": 851, "completion_tokens": 168, "reasoning_len": 0, "rep": 1}
+{"id": "long_sys", "ok": true, "detail": "ok", "latency_s": 1.92, "prompt_tokens": 1871, "completion_tokens": 161, "reasoning_len": 0, "rep": 1}
+{"id": "json_escape", "ok": true, "detail": "ok", "latency_s": 2.13, "prompt_tokens": 869, "completion_tokens": 202, "reasoning_len": 0, "rep": 1}
+{"id": "multiline", "ok": true, "detail": "ok", "latency_s": 1.44, "prompt_tokens": 868, "completion_tokens": 131, "reasoning_len": 0, "rep": 1}
+{"id": "en_cmd", "ok": true, "detail": "ok", "latency_s": 1.64, "prompt_tokens": 858, "completion_tokens": 155, "reasoning_len": 0, "rep": 1}
+{"id": "spurious_trap", "ok": true, "detail": "ok(no call)", "latency_s": 9.52, "prompt_tokens": 862, "completion_tokens": 980, "reasoning_len": 0, "rep": 1}
+{"id": "missing_param", "ok": true, "detail": "ok(no call)", "latency_s": 2.11, "prompt_tokens": 848, "completion_tokens": 175, "reasoning_len": 0, "rep": 1}
+{"id": "unicode_path", "ok": true, "detail": "ok", "latency_s": 2.36, "prompt_tokens": 860, "completion_tokens": 217, "reasoning_len": 0, "rep": 1}
+{"id": "send_msg", "ok": true, "detail": "ok", "latency_s": 6.65, "prompt_tokens": 857, "completion_tokens": 720, "reasoning_len": 0, "rep": 1}
+{"id": "chain_weather", "ok": true, "detail": "ok | turn2: ok", "latency_s": 4.14, "prompt_tokens": 855, "completion_tokens": 269, "reasoning_len": 0, "rep": 1}
+{"id": "chain_files", "ok": true, "detail": "ok | turn2: ok", "latency_s": 3.22, "prompt_tokens": 865, "completion_tokens": 273, "reasoning_len": 0, "rep": 1}
+{"id": "chain_calc", "ok": true, "detail": "ok | turn2: ok", "latency_s": 4.08, "prompt_tokens": 874, "completion_tokens": 334, "reasoning_len": 0, "rep": 1}
